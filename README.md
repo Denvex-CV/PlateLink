@@ -41,7 +41,7 @@ Install **once** — every future update is detected, downloaded, SHA-256 verifi
 | :--- | :--- | :--- | :--- |
 | **Windows x64** | `PlateLink-<version>-Setup.exe` | Standard per-user install (Start Menu & Desktop shortcuts, no admin rights) | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/latest) |
 | **Windows x64** | `PlateLink-<version>-Windows-x64.zip` | Portable extract-and-run folder (`PlateLink\PlateLink.exe`) | [Download Portable ZIP](https://github.com/Denvex-CV/PlateLink/releases/latest) |
-| **Android (8.0+)** | `PlateLink-<version>.apk` | Direct phone install with built-in in-app updater | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/latest) |
+| **Android (15+)** | `PlateLink-<version>.apk` | Direct phone install with built-in in-app updater | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/latest) |
 
 > Check the **[Latest Release](https://github.com/Denvex-CV/PlateLink/releases/latest)** page for the exact filenames, release notes, and SHA-256 checksums attached to each build.
 
@@ -123,7 +123,7 @@ You never need to revisit GitHub, run terminal commands, or edit Windows environ
 3. Future updates replace the folder safely in place while keeping your local database and photos untouched.
 
 ### Android (Direct APK)
-1. Download `PlateLink-<version>.apk` on your Android 8.0+ phone and install it.
+1. Download `PlateLink-<version>.apk` on your Android 15+ phone and install it.
 2. On first launch, enter your **hosted HTTPS PlateLink server URL** *(Android connects to a hosted HTTPS backend — it does not run PostgreSQL/PostGIS locally on the phone).*
 3. When a future update ships, tap **Update now** in the in-app prompt.
 
