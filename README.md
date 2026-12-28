@@ -98,7 +98,7 @@
 | `PlateLink-0.3.5-Windows-x64.zip` | `cea6b3b677a8819ce3a8da29a5705449c90726cc021874fe6b86270ef9bf41c2` |
 | `PlateLink-0.3.5-Setup-arm64.exe` | `67ca5da85fc5f0e00c8bab4a0b630d337f0947830fc211bd4fa092faf8d6becb` |
 | `PlateLink-0.3.5-Windows-arm64.zip` | `5dcd2f68310da5d5550687c116cfec48d96848c4aabe573700e975e279d4b469` |
-| `PlateLink-0.3.5.apk` | `8989b0d8c820aaa2e86dac25150a7bd7e267e828ba0c2caf413e0aadc6eca2cf` |
+| `PlateLink-0.3.5.apk` | `d4eebe67e7013f288cb6b80405c67c213b653feea72f9e0387a03d42d9da229d` |
 
 <details>
 <summary><strong>Verify on Windows (PowerShell)</strong></summary>
