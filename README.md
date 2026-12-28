@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Pre--release-v0.3.5-B83226?style=for-the-badge&labelColor=31576A" alt="PlateLink v0.3.5 Pre-release" />
   </a>
   <img src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-31576A?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows x64 and ARM64" />
-  <img src="https://img.shields.io/badge/Android-15%2B%20(API%2035%2B)-31576A?style=for-the-badge&logo=android&logoColor=white" alt="Android 15+" />
+  <img src="https://img.shields.io/badge/Android-14%2B%20(API%2034%2B)-31576A?style=for-the-badge&logo=android&logoColor=white" alt="Android 14+" />
   <img src="https://img.shields.io/badge/Region-India%20Only-B83226?style=for-the-badge" alt="India Only" />
   <img src="https://img.shields.io/badge/Updates-SHA--256%20Verified-31576A?style=for-the-badge" alt="SHA-256 Verified Updates" />
 </p>
@@ -45,9 +45,9 @@
 | **Windows Intel / AMD (x64)** | `PlateLink-0.3.5-Windows-x64.zip` | Portable extract-and-run folder | [Download ZIP (204.5 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Windows-x64.zip) |
 | **Windows ARM64** | `PlateLink-0.3.5-Setup-arm64.exe` | Snapdragon / ARM64 Windows laptops | [Download ARM64 Installer (140.6 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Setup-arm64.exe) |
 | **Windows ARM64** | `PlateLink-0.3.5-Windows-arm64.zip` | Portable ARM64 extract-and-run folder | [Download ARM64 ZIP (201.4 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Windows-arm64.zip) |
-| **Android 15+ (API 35+)** | `PlateLink-0.3.5.apk` | Direct install on Android 15 & 16 phones (pre-configured) | [Download APK (6.4 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5.apk) |
+| **Android 14+ (API 34+)** | `PlateLink-0.3.5.apk` | Direct install on Android 14, 15 & 16 phones (pre-configured) | [Download APK (6.4 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5.apk) |
 
-> **On Android 14 or older?** The APK strictly targets **Android 15+ (`minSdk 35`)**, so older Android versions will show *"problem while parsing the package"*. Open [platelink-source.onrender.com](https://platelink-source.onrender.com) in Chrome and tap **Add to Home Screen** instead.
+> **On Android 13 or older?** The APK strictly targets **Android 14+ (`minSdk 34`)**, so older Android versions will show *"problem while parsing the package"*. Open [platelink-source.onrender.com](https://platelink-source.onrender.com) in Chrome and tap **Add to Home Screen** instead.
 
 ---
 
@@ -84,8 +84,8 @@
 1. Download and extract the entire `PlateLink-0.3.5-Windows-x64.zip` (or ARM64 ZIP) folder together.
 2. Double-click `PlateLink\PlateLink.exe` (keep all DLLs, `locales/`, and `resources/` beside it).
 
-### Android 15+ (Direct APK)
-1. Download `PlateLink-0.3.5.apk` on an **Android 15 or 16** phone and install it.
+### Android 14+ (Direct APK)
+1. Download `PlateLink-0.3.5.apk` on an **Android 14, 15, or 16** phone and install it.
 2. It opens pre-configured to the live PlateLink server (`https://platelink-source.onrender.com`) — sign in with the same account used on web or Windows.
 
 ---
@@ -98,7 +98,7 @@
 | `PlateLink-0.3.5-Windows-x64.zip` | `cea6b3b677a8819ce3a8da29a5705449c90726cc021874fe6b86270ef9bf41c2` |
 | `PlateLink-0.3.5-Setup-arm64.exe` | `67ca5da85fc5f0e00c8bab4a0b630d337f0947830fc211bd4fa092faf8d6becb` |
 | `PlateLink-0.3.5-Windows-arm64.zip` | `5dcd2f68310da5d5550687c116cfec48d96848c4aabe573700e975e279d4b469` |
-| `PlateLink-0.3.5.apk` | `f055acb434e1569d62309d6bef581d67cd08b39853ff806cd1f99ccd430cd263` |
+| `PlateLink-0.3.5.apk` | `8989b0d8c820aaa2e86dac25150a7bd7e267e828ba0c2caf413e0aadc6eca2cf` |
 
 <details>
 <summary><strong>Verify on Windows (PowerShell)</strong></summary>
@@ -124,7 +124,7 @@ Once installed from a **non-prerelease** release, PlateLink checks its platform-
 
 - **Evaluation build:** Verify checksums before running. Do not rely on PlateLink as food-safety certification or your only backup of operational records.
 - **Unsigned Windows installers:** Windows Defender SmartScreen may show an *Unknown publisher* warning on first launch until a code-signing certificate is configured. ARM64 builds are verified structurally and still awaiting testing on ARM64 hardware.
-- **Android signing:** `PlateLink-0.3.5.apk` is currently debug-signed and requires **Android 15+ (`minSdk 35`)**. Uninstall any differently signed older APK before installing.
+- **Android signing:** `PlateLink-0.3.5.apk` is currently debug-signed and requires **Android 14+ (`minSdk 34`)**. Uninstall any differently signed older APK before installing.
 - **Privacy & account deletion:** Read the full [Privacy Policy](https://platelink-source.onrender.com/privacy). You can permanently delete your account inside **Account → Delete account**.
 
 <div align="center">
