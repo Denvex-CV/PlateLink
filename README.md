@@ -1,170 +1,132 @@
 <div align="center">
 
-<h1>PlateLink</h1>
+# PlateLink
 
-<p><strong>From campus kitchens to local tables — fast, verifiable surplus food redistribution.</strong></p>
+**From campus kitchens to local tables — fast, verifiable surplus food redistribution for India.**
 
 <p>
-  <a href="https://github.com/Denvex-CV/PlateLink/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Denvex-CV/PlateLink?style=for-the-badge&color=B83226&labelColor=31576A&label=Latest" alt="Latest Release" />
+  <a href="https://github.com/Denvex-CV/PlateLink/releases/tag/v0.3.5">
+    <img src="https://img.shields.io/badge/Pre--release-v0.3.5-B83226?style=for-the-badge&labelColor=31576A" alt="PlateLink v0.3.5 Pre-release" />
   </a>
-  <img src="https://img.shields.io/badge/Windows-x64-31576A?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows x64" />
-  <img src="https://img.shields.io/badge/Android-Direct%20APK-31576A?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" />
-  <img src="https://img.shields.io/badge/Updates-Automatic%20%7C%20SHA--256-B83226?style=for-the-badge" alt="Automatic SHA-256 Verified Updates" />
+  <img src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-31576A?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows x64 and ARM64" />
+  <img src="https://img.shields.io/badge/Android-15%2B%20(API%2035%2B)-31576A?style=for-the-badge&logo=android&logoColor=white" alt="Android 15+" />
+  <img src="https://img.shields.io/badge/Region-India%20Only-B83226?style=for-the-badge" alt="India Only" />
+  <img src="https://img.shields.io/badge/Updates-SHA--256%20Verified-31576A?style=for-the-badge" alt="SHA-256 Verified Updates" />
 </p>
 
 <p>
-  <a href="https://github.com/Denvex-CV/PlateLink/releases/latest"><strong>Download Latest Release</strong></a>
+  <a href="https://platelink-source.onrender.com"><strong>Open Web App / PWA</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Denvex-CV/PlateLink/releases/tag/v0.3.5"><strong>Download v0.3.5</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#how-it-works">How It Works</a>
   &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a>
   &nbsp;·&nbsp;
-  <a href="#features">Features</a>
-  &nbsp;·&nbsp;
-  <a href="#automatic-updates">Auto-Updates</a>
-  &nbsp;·&nbsp;
   <a href="#verify-downloads">Verify Checksums</a>
+  &nbsp;·&nbsp;
+  <a href="https://platelink-source.onrender.com/privacy">Privacy Policy</a>
 </p>
 
 </div>
 
 ---
 
-> **Official Releases Repository** — This repository distributes compiled **PlateLink** installers, portable archives, Android APKs, SHA-256 checksums, and update manifests only. No source code is published here.
+> **Official Releases Repository** — This public repository hosts compiled **PlateLink** installers, portable archives, Android APKs, SHA-256 checksums, and update manifests only. No source code is published here.
 
 ---
 
-## Downloads
+## Downloads (`v0.3.5` Pre-release)
 
-Install **once** — every future update is detected, downloaded, SHA-256 verified, and applied automatically inside the app.
-
-| Platform | Package | Recommended For | Download |
+| Platform | File | Best For | Direct Link |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | `PlateLink-<version>-Setup.exe` | Standard per-user install (Start Menu & Desktop shortcuts, no admin rights) | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/latest) |
-| **Windows x64** | `PlateLink-<version>-Windows-x64.zip` | Portable extract-and-run folder (`PlateLink\PlateLink.exe`) | [Download Portable ZIP](https://github.com/Denvex-CV/PlateLink/releases/latest) |
-| **Android (15+)** | `PlateLink-<version>.apk` | Direct phone install with built-in in-app updater | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/latest) |
+| **Web / PWA (Any Device)** | Browser / Home Screen | Android 14 & older, iPhone Safari, Chromebooks — zero install fee | [Open PlateLink](https://platelink-source.onrender.com) |
+| **Windows Intel / AMD (x64)** | `PlateLink-0.3.5-Setup.exe` | Standard per-user install (no admin rights needed) | [Download Installer (149.7 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Setup.exe) |
+| **Windows Intel / AMD (x64)** | `PlateLink-0.3.5-Windows-x64.zip` | Portable extract-and-run folder | [Download ZIP (204.5 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Windows-x64.zip) |
+| **Windows ARM64** | `PlateLink-0.3.5-Setup-arm64.exe` | Snapdragon / ARM64 Windows laptops | [Download ARM64 Installer (140.6 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Setup-arm64.exe) |
+| **Windows ARM64** | `PlateLink-0.3.5-Windows-arm64.zip` | Portable ARM64 extract-and-run folder | [Download ARM64 ZIP (201.4 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5-Windows-arm64.zip) |
+| **Android 15+ (API 35+)** | `PlateLink-0.3.5.apk` | Direct install on Android 15 & 16 phones (pre-configured) | [Download APK (6.4 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v0.3.5/PlateLink-0.3.5.apk) |
 
-> Check the **[Latest Release](https://github.com/Denvex-CV/PlateLink/releases/latest)** page for the exact filenames, release notes, and SHA-256 checksums attached to each build.
+> **On Android 14 or older?** The APK strictly targets **Android 15+ (`minSdk 35`)**, so older Android versions will show *"problem while parsing the package"*. Open [platelink-source.onrender.com](https://platelink-source.onrender.com) in Chrome and tap **Add to Home Screen** instead.
 
 ---
 
-## How PlateLink Works
+## How It Works
 
 ```text
-  Campus Kitchen              5 km Ranked Match             Verified Handoff            Distribution Ledger
- ┌────────────────┐         ┌──────────────────┐          ┌──────────────────┐         ┌────────────────────┐
- │ Post surplus   │  ────▶  │ Rank eligible    │  ────▶   │ Evidence photo,  │  ────▶  │ Track distributed, │
- │ batch & expiry │         │ NGOs by distance,│          │ checks & dual    │         │ discarded & open   │
- │ ceiling        │         │ capacity & rate  │          │ actor sign-off   │         │ quantities         │
- └────────────────┘         └──────────────────┘          └──────────────────┘         └────────────────────┘
+  1. Kitchen Lists Surplus    2. India NGO Verifies       3. 1-Click City Connect     4. Accept & Track Handoff
+ ┌────────────────────────┐  ┌────────────────────────┐  ┌────────────────────────┐  ┌────────────────────────┐
+ │ Donor registers with   │  │ NGO submits 14-digit   │  │ Same city · within     │  │ Accept / Decline offer,│
+ │ city & pickup point,   ├─►│ FSSAI, expiry date &   ├─►│ 5 km — connect with    ├─►│ inspection, photo,     │
+ │ posts food batch       │  │ certificate (PDF/img)  │  │ 1 click (or invite)    │  │ sign-off & ledger      │
+ └────────────────────────┘  └────────────────────────┘  └────────────────────────┘  └────────────────────────┘
 ```
 
 ---
 
-## Features
+## What's New in `v0.3.5`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Smart 5 km PostGIS Matching</h3>
-      <p>Calculates real geodesic distances and available NGO storage capacity automatically, cascading offers one partner at a time without resetting expiry deadlines.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Custody &amp; Audit Ledger</h3>
-      <p>Separates listing photos from handoff evidence, enforces two-party verification on pickups, and reconciles distributed and discarded weights transparently.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Google Maps, GPS &amp; Aerial View</h3>
-      <p>Interactive pin picker with address search, OS GPS with network geolocation fallback, satellite toggle, multi-kitchen management, and Google 3D Aerial View previews where supported.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Mobile-First Phone UX</h3>
-      <p>Edge-to-edge Android layout with safe-area padding, bottom tab navigation, full-width bottom-sheet dialogs, native camera/gallery photo uploads, and predictive back support.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Offline-Resilient Desktop App</h3>
-      <p>Runs a local loopback workspace with PGlite/PostGIS on Windows x64 — zero Node.js, database, PATH edits, or environment variable setup required.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Zero-Config In-App Updates</h3>
-      <p>Checks for updates quietly in the background, verifies SHA-256 checksums before touching installed files, fails silently when offline, and relaunches cleanly after updating.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Automatic Updates
-
-You never need to revisit GitHub, run terminal commands, or edit Windows environment variables after your first install.
-
-| Platform | Experience | Update Feed |
-| :--- | :--- | :--- |
-| **Windows** | Downloads silently in the background with live progress, then shows a clean **`Restart to update` / `Later`** pill (or installs cleanly on exit). Works for **both** `Setup.exe` and portable `PlateLink.exe`. | [`latest.json`](https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest.json) |
-| **Android** | Checks automatically on launch, prompts with release notes, verifies SHA-256, and opens Android's native 1-tap installer. *(One-time **"Allow from this source"** toggle required on first self-update.)* | [`latest-android.json`](https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest-android.json) |
-| **Web / Hosted** | Detects server redeploys automatically via `/api/version` and shows a subtle **`New version available — Reload`** notice. | Built into server |
+- **India-only mandatory NGO verification:** Requires a 14-digit FSSAI license number, future expiry date, and PDF/JPG/PNG certificate upload (optional NGO Darpan ID) directly inside `Join as NGO` Step 3 and at the top of `Account`. Official-domain submissions passing all 7 checks activate with an honest **Auto-Checked** badge; webmail or flagged submissions queue for Admin review.
+- **1-click same-city Donor ↔ Verified NGO connect:** Verified standalone NGOs can connect directly to donor kitchens in the same city within 5 km (no invite code required), and donors can add nearby verified NGOs with 1 click. Waiting `Unmatched` donations match automatically on connect.
+- **GPS city auto-fill & cleaner Google Maps:** `Use GPS`, map clicks, and pin drags auto-fill the **City** field via Google Maps Geocoder. The `Map | Satellite | Aerial | Reset` bar sits cleanly above the map with zero overlap on Google branding or terms.
+- **Launch & safety upgrades:** Zero-`401` session check (`0` console errors in Lighthouse), public [`/privacy`](https://platelink-source.onrender.com/privacy) page, self-service **Account → Delete account** (preserving invited NGOs if a donor deletes), React crash fallback screen, and optional scrubbed Sentry error reporting.
 
 ---
 
 ## Quick Start
 
 ### Windows (Installer — Recommended)
-1. Download `PlateLink-<version>-Setup.exe` from the [Latest Release](https://github.com/Denvex-CV/PlateLink/releases/latest).
-2. Run the setup wizard — it installs for your Windows account inside `%LOCALAPPDATA%\Programs\PlateLink` (no administrator rights needed).
+1. Download `PlateLink-0.3.5-Setup.exe` (Intel/AMD) or `PlateLink-0.3.5-Setup-arm64.exe` (ARM64).
+2. Run the wizard — installs per-user under `%LOCALAPPDATA%\Programs\PlateLink` (no admin rights required).
 3. Launch **PlateLink** from the Start menu or Desktop shortcut.
-4. Future updates appear automatically inside the app (`Settings → Updates` also lets you check manually anytime).
 
 ### Windows (Portable)
-1. Download `PlateLink-<version>-Windows-x64.zip` and extract the **entire** `PlateLink` folder together.
-2. Double-click `PlateLink\PlateLink.exe` (keep all adjacent DLLs, `locales/`, and `resources/` in the same folder).
-3. Future updates replace the folder safely in place while keeping your local database and photos untouched.
+1. Download and extract the entire `PlateLink-0.3.5-Windows-x64.zip` (or ARM64 ZIP) folder together.
+2. Double-click `PlateLink\PlateLink.exe` (keep all DLLs, `locales/`, and `resources/` beside it).
 
-### Android (Direct APK)
-1. Download `PlateLink-<version>.apk` on your Android 15+ phone and install it.
-2. On first launch, enter your **hosted HTTPS PlateLink server URL** *(Android connects to a hosted HTTPS backend — it does not run PostgreSQL/PostGIS locally on the phone).*
-3. When a future update ships, tap **Update now** in the in-app prompt.
+### Android 15+ (Direct APK)
+1. Download `PlateLink-0.3.5.apk` on an **Android 15 or 16** phone and install it.
+2. It opens pre-configured to the live PlateLink server (`https://platelink-source.onrender.com`) — sign in with the same account used on web or Windows.
 
 ---
 
 ## Verify Downloads
 
-Every release ships with `SHA256SUMS.txt` (Windows) and `PlateLink-<version>-android-SHA256SUMS.txt` (Android).
+| File | SHA-256 |
+| :--- | :--- |
+| `PlateLink-0.3.5-Setup.exe` | `6b8af438d4d6dcb7a9f5fa32cb9a1135f0b0eab893f7b0b6ac351af3a56b8d2c` |
+| `PlateLink-0.3.5-Windows-x64.zip` | `cea6b3b677a8819ce3a8da29a5705449c90726cc021874fe6b86270ef9bf41c2` |
+| `PlateLink-0.3.5-Setup-arm64.exe` | `67ca5da85fc5f0e00c8bab4a0b630d337f0947830fc211bd4fa092faf8d6becb` |
+| `PlateLink-0.3.5-Windows-arm64.zip` | `5dcd2f68310da5d5550687c116cfec48d96848c4aabe573700e975e279d4b469` |
+| `PlateLink-0.3.5.apk` | `f055acb434e1569d62309d6bef581d67cd08b39853ff806cd1f99ccd430cd263` |
 
 <details>
-<summary><strong>How to verify SHA-256 on Windows (PowerShell)</strong></summary>
+<summary><strong>Verify on Windows (PowerShell)</strong></summary>
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PlateLink-<version>-Setup.exe
-Get-FileHash -Algorithm SHA256 .\PlateLink-<version>-Windows-x64.zip
-```
-
-Compare the output hash against the matching line in `SHA256SUMS.txt` on the release page.
-
-</details>
-
-<details>
-<summary><strong>How to verify SHA-256 on macOS / Linux</strong></summary>
-
-```bash
-sha256sum -c SHA256SUMS.txt
+Get-FileHash -Algorithm SHA256 .\PlateLink-0.3.5-Setup.exe
+Get-FileHash -Algorithm SHA256 .\PlateLink-0.3.5-Windows-x64.zip
 ```
 
 </details>
+
+---
+
+## Automatic Updates
+
+Once installed from a **non-prerelease** release, PlateLink checks its platform-specific manifest (`latest.json`, `latest-win32-arm64.json`, or `latest-android.json`), verifies the package's SHA-256 digest over HTTPS, and prompts you to update inside the app.
+
+> *Note:* Because `v0.3.5` is currently published as a **Pre-release**, existing builds won't auto-update to it until it is marked **Latest**.
 
 ---
 
 ## Evaluation & Security Notices
 
-- **Evaluation build:** PlateLink is currently an evaluation application — use synthetic records only and do not rely on it as food-safety certification or sole record storage.
-- **Unsigned Windows builds:** Until a Windows code-signing certificate is configured, Microsoft Defender SmartScreen may display an *Unknown publisher* prompt on first launch. Verify the SHA-256 checksum before running.
-- **Data location:** Desktop data lives under your Windows user profile (`%APPDATA%\PlateLink`), completely separate from the install directory, so updates and uninstalls never erase your local records.
-- **Keyboard shortcuts (Desktop):** `Ctrl+1` focuses the main local workspace; `Ctrl+2` opens a separate second sign-in window.
-
----
+- **Evaluation build:** Verify checksums before running. Do not rely on PlateLink as food-safety certification or your only backup of operational records.
+- **Unsigned Windows installers:** Windows Defender SmartScreen may show an *Unknown publisher* warning on first launch until a code-signing certificate is configured. ARM64 builds are verified structurally and still awaiting testing on ARM64 hardware.
+- **Android signing:** `PlateLink-0.3.5.apk` is currently debug-signed and requires **Android 15+ (`minSdk 35`)**. Uninstall any differently signed older APK before installing.
+- **Privacy & account deletion:** Read the full [Privacy Policy](https://platelink-source.onrender.com/privacy). You can permanently delete your account inside **Account → Delete account**.
 
 <div align="center">
-  <small>PlateLink &nbsp;·&nbsp; Compiled binaries &amp; signed update manifests only &nbsp;·&nbsp; <a href="https://github.com/Denvex-CV/PlateLink/releases">All Releases</a></small>
+  <small>PlateLink &nbsp;·&nbsp; Compiled binaries &amp; SHA-256 verified update manifests only &nbsp;·&nbsp; <a href="https://github.com/Denvex-CV/PlateLink/releases">All Releases</a></small>
 </div>
