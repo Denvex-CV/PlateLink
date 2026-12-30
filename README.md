@@ -1,3 +1,7 @@
+> [!CAUTION]
+> **Proprietary & Closed Source — All Rights Reserved.**
+> **PlateLink** and its source code are **NOT open source**. No source code is published here, and **no permission is granted to copy, fork, modify, redistribute, mirror, reverse engineer, or reuse** this software, its binaries, branding, assets, or documentation without prior written permission from the owner.
+
 <div align="center">
 
 <img src="assets/logo.png" alt="PlateLink logo" width="92" height="92" />
@@ -28,8 +32,6 @@
 </div>
 
 ---
-
-> **Official Releases Repository** — This public repository publishes compiled **PlateLink** installers, signed Android APKs, SHA-256 checksums, and Android update manifests only. No source code or private configuration is stored here. Starting with `v5.5.0`, release bundles ship `.exe` and `.apk` binaries only (**no `.zip` archives**).
 
 ## Downloads (`v5.5.0`)
 
@@ -91,6 +93,13 @@ Compare against `SHA256SUMS.txt` and `PlateLink-5.5.0-android-SHA256SUMS.txt` at
 - **Food-safety responsibility:** Donor kitchens and NGOs remain physically responsible for inspecting food quality, safe holding temperatures, allergen labeling, and complying with applicable FSSAI surplus-food regulations.
 - **Unsigned Windows installers:** Windows Defender SmartScreen may show an *Unknown publisher* prompt on first launch until code signing is configured.
 - **Policies:** [Privacy Policy](https://phonkblaster.me/privacy-policy) · [Terms of Service](https://phonkblaster.me/terms-of-service) · [Refund Policy](https://phonkblaster.me/refund-policy) · [Contact Us](https://phonkblaster.me/contact) · [About Us](https://phonkblaster.me/about). Signed-in users can delete their account and associated data directly inside **Settings → Delete My Account**.
+
+
+## License & Proprietary Notice
+
+- **Not Open Source — All Rights Reserved.** PlateLink (application binaries, backend, UI, artwork, logo, and documentation) is strictly proprietary software.
+- **Strictly Prohibited:** Copying, redistributing, re-hosting, modifying, decompiling, reverse engineering, or publishing derivative works without explicit written authorization is prohibited.
+- This repository exists solely to distribute official compiled **PlateLink** releases, SHA-256 checksums, and Android update manifests to end users.
 
 <div align="center">
   <small>PlateLink &nbsp;·&nbsp; Compiled installers, signed APKs &amp; SHA-256 checksums only &nbsp;·&nbsp; <a href="https://github.com/Denvex-CV/PlateLink/releases">All Releases</a></small>
