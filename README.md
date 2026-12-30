@@ -43,7 +43,7 @@
 | **Windows Intel / AMD (x64)** | `PlateLink-5.0.2-Windows-x64.zip` | Portable extract-and-run folder / updater payload | [Download ZIP (151.4 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v5.0.2/PlateLink-5.0.2-Windows-x64.zip) |
 | **Windows ARM64** | `PlateLink-5.0.2-Setup-arm64.exe` | Snapdragon / ARM64 Windows 11 PCs | [Download ARM64 Installer (102.0 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v5.0.2/PlateLink-5.0.2-Setup-arm64.exe) |
 | **Windows ARM64** | `PlateLink-5.0.2-Windows-arm64.zip` | Portable ARM64 extract-and-run folder | [Download ARM64 ZIP (149.2 MB)](https://github.com/Denvex-CV/PlateLink/releases/download/v5.0.2/PlateLink-5.0.2-Windows-arm64.zip) |
-| **Android 14+ (API 34+)** | `PlateLink-5.0.0.apk` | Current signed APK (loads v5.0.2 UI automatically) | [Download v5.0.0 APK](https://github.com/Denvex-CV/PlateLink/releases/download/v5.0.0/PlateLink-5.0.0.apk) |
+| **Android 14+ (API 34+)** | `PlateLink-5.0.2.apk` | Release-signed APK for Android 14, 15 & 16+ | [Download v5.0.2 APK (358 KB)](https://github.com/Denvex-CV/PlateLink/releases/download/v5.0.2/PlateLink-5.0.2.apk) |
 
 ---
 
@@ -67,6 +67,7 @@
 | `PlateLink-5.0.2-Windows-x64.zip` | `042b604487d526bf824a62c1ef75745b1fefab7c9a52f45748cdda3f2dbd5d6b` |
 | `PlateLink-5.0.2-Setup-arm64.exe` | `5dbebaf2df19e3434d2343cd2ce0ac722be8b1922166ee350767a7f9635e02b5` |
 | `PlateLink-5.0.2-Windows-arm64.zip` | `8683e9b14641ee286ebb43dd8379ff16e567c66e8720f59e25044bedd607e17b` |
+| `PlateLink-5.0.2.apk` | `170fa6b53a81731599efe21995cbdf2614de8e8964b031cc20cb51663822477f` |
 
 <details>
 <summary><strong>Verify on Windows (PowerShell)</strong></summary>
@@ -83,7 +84,7 @@ Get-FileHash -Algorithm SHA256 .\PlateLink-5.0.2-Windows-x64.zip
 ## Automatic Updates
 
 - **Windows (x64 & ARM64):** Installed apps check `latest.json` (or `latest-win32-arm64.json` on ARM64) over HTTPS, verify the SHA-256 digest, install cleanly on restart, and open **What’s New**.
-- **Android 14+:** Installed apps automatically load the latest v5.0.2 workspace interface.
+- **Android 14+:** Installed apps (v4.0+ / v5.0.0) check `latest-android.json` over HTTPS, verify the SHA-256 digest, display **What’s New**, and install in place cleanly.
 
 ---
 
