@@ -1,106 +1,184 @@
 > [!CAUTION]
 > **Proprietary & Closed Source — All Rights Reserved.**
-> **PlateLink** and its source code are **NOT open source**. No source code is published here, and **no permission is granted to copy, fork, modify, redistribute, mirror, reverse engineer, or reuse** this software, its binaries, branding, assets, or documentation without prior written permission from the owner.
+> **PlateLink** and its source code are **NOT open source**. No source code is published in this repository, and **no permission is granted to copy, fork, modify, redistribute, mirror, decompile, reverse engineer, or reuse** this software, its installers, APKs, artwork, branding, or documentation without prior written authorization from the owner.
 
 <div align="center">
 
-<img src="assets/logo.png" alt="PlateLink logo" width="92" height="92" />
+<img src="assets/logo.png" alt="PlateLink logo" width="96" height="96" />
 
 # PlateLink
 
-**Surplus vegetarian food redistribution for India — fast matching, verified custody, and audit-ready traceability.**
+**Production-grade surplus vegetarian food rescue for India — verified NGO matching, tamper-evident custody chains, thermal safety guidance, and audit-ready impact reporting.**
 
 <p>
-  <a href="https://github.com/Denvex-CV/PlateLink/releases/tag/v5.5.0">
-    <img src="https://img.shields.io/badge/release-v5.5.0-C62828?style=for-the-badge&labelColor=141111" alt="PlateLink v5.5.0" />
+  <a href="https://github.com/Denvex-CV/PlateLink/releases/tag/v5.6.0-rc.1">
+    <img src="https://img.shields.io/badge/release-v5.6.0--rc.1%20(Latest)-C62828?style=for-the-badge&labelColor=141111" alt="PlateLink v5.6.0-rc.1" />
   </a>
   <img src="https://img.shields.io/badge/Windows-x64-1F1E1D?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Android-14%2B%20(API%2034%2B)-1F1E1D?style=for-the-badge&logo=android&logoColor=white" alt="Android 14+" />
   <img src="https://img.shields.io/badge/Region-India%20Only-C62828?style=for-the-badge" alt="India Only" />
-  <img src="https://img.shields.io/badge/Integrity-SHA--256%20Verified-15803D?style=for-the-badge" alt="SHA-256 Verified" />
+  <img src="https://img.shields.io/badge/Custody-Ed25519%20Hash--Chained-15803D?style=for-the-badge" alt="Ed25519 Hash-Chained" />
+  <img src="https://img.shields.io/badge/License-Proprietary-141111?style=for-the-badge" alt="Proprietary License" />
 </p>
 
 <p>
-  <a href="#downloads-v550"><strong>Downloads</strong></a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-v550">What’s New</a> &nbsp;·&nbsp;
-  <a href="#how-it-works">How It Works</a> &nbsp;·&nbsp;
-  <a href="#verify-downloads-sha-256">Verify Checksums</a> &nbsp;·&nbsp;
-  <a href="https://phonkblaster.me">Verified NGO Directory</a> &nbsp;·&nbsp;
-  <a href="https://phonkblaster.me/privacy-policy">Privacy</a>
+  <a href="#downloads-v560-rc1"><strong>Downloads</strong></a> &nbsp;·&nbsp;
+  <a href="#rescue-engines">Rescue Engines</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-v560-rc1">What’s New</a> &nbsp;·&nbsp;
+  <a href="#architecture--platform-boundaries">Architecture</a> &nbsp;·&nbsp;
+  <a href="#verify-integrity-sha-256--certificate">Verify Checksums</a> &nbsp;·&nbsp;
+  <a href="https://phonkblaster.me">Web Directory</a> &nbsp;·&nbsp;
+  <a href="https://phonkblaster.me/guides">Guides</a>
 </p>
 
 </div>
 
 ---
 
-## Downloads (`v5.5.0`)
+## Downloads (`v5.6.0-rc.1`)
 
-| Platform | File | Size | Direct Download |
-| :--- | :--- | :--- | :--- |
-| **Windows Intel / AMD (x64)** | `PlateLink-5.5.0-Setup.exe` | 109.7 MB | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/download/v5.5.0/PlateLink-5.5.0-Setup.exe) |
-| **Android 14+ (API 34+)** | `PlateLink-5.5.0.apk` | 289 KB | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/download/v5.5.0/PlateLink-5.5.0.apk) |
-| **Web Directory** | Public lookup & downloads | Browser | [phonkblaster.me/downloads](https://phonkblaster.me/downloads) |
+> **Channel notice:** `v5.6.0-rc.1` is named as a pre-release while published as GitHub **`Latest`** so existing Windows and Android installations can update automatically. No `.zip` archives are shipped — direct installers and signed APKs only.
 
-*(Upgrading from `v5.0.2` on Windows? Run `PlateLink-5.5.0-Setup.exe` directly — `.zip` update bundles were removed per release policy. Android 14+ installs update in place automatically via `latest-android.json`.)*
+| Platform | Artifact | Size | Version / Code | Direct Download |
+| :--- | :--- | :--- | :--- | :--- |
+| **Windows Intel / AMD (x64)** | `PlateLink-5.6.0-rc.1-Setup.exe` | 109.6 MB (`114,893,315 B`) | `5.6.0-rc.1` | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/PlateLink-5.6.0-rc.1-Setup.exe) |
+| **Android 14+ (API 34+)** | `PlateLink-5.6.0-rc.1.apk` | 294 KB (`300,926 B`) | `5.6.0-rc.1` (`50600`) | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/PlateLink-5.6.0-rc.1.apk) |
+| **Web Directory & Guides** | Public read-only portal | Browser | Live | [phonkblaster.me/downloads](https://phonkblaster.me/downloads) |
 
-## What’s New in `v5.5.0`
-
-- **Bespoke 4.2s Startup Intro:** Full-bleed warm canvas with converging crimson arcs, exact vector bowl-and-handshake stroke drawing, crimson flood-fill lock, masked `PlateLink` wordmark reveal, and curved upward curtain handoff (reduced-motion safe, plays once per session).
-- **Animated What’s New Carousel:** Paginated 3-card update dialog and mobile bottom sheet featuring a floating PlateLink phone hero illustration, themed icon badges, smooth dot transitions, and **Explore What’s New** CTA.
-- **Refined Bright Light UI & Finalized Mark:** Cohesive light palette across web, desktop, and Android with the finalized open-bowl handshake icon and crisp `Plate` / `Link` spacing.
-- **Symmetrically Curved Modals & Floating Pill Scrollbars:** Rounded left and right corners across every popup and sheet with thin pill scrollbars and zero native square arrows.
-- **Sticky Top Bar & Fixed Mobile Nav:** Header remains pinned while scrolling on desktop and mobile, desktop nav tabs stay on one line, and mobile bottom navigation stays anchored at the bottom.
-- **Balanced Dashboard & 4-Column Footer:** Unstretched empty `Food Share` cards, unclipped `Nearby NGOs` hints, streamlined Settings, and a calm 4-column footer (`PlateLink`, `Platform`, `Company`, `Terms & Policies`).
-- **Draft Plans Preview (`/pricing`):** UI-only INR comparison preview (`Community Free`, `Donor Pro ₹299/mo`, `Multi-Branch ₹799/mo`) with no live payment collection yet.
-- **Performance & Responsiveness:** Removed heavy full-screen SVG noise filters and GPU-expensive `backdrop-filter` blurs over live maps, headers, and dialogs while preserving live SSE reconnects and session reliability.
-
-## How It Works
-
-| Step | Action | Outcome |
+| Release Metadata | Purpose | Link |
 | :--- | :--- | :--- |
-| **1. List** | Donor kitchen posts surplus vegetarian food with quantity, holding temperature, and use-by time | Large lots auto-split atomically across 2–3 verified NGOs within 5 km |
-| **2. Match & Verify** | Same-city verified NGOs receive live offers | Fail-closed KYC/FSSAI admin review ensures only approved partners receive offers |
-| **3. Handover** | Pickup inspection checklist, EXIF-stripped evidence photo, and scoped volunteer relay (`/relay`) | Signed timestamps establish custody from kitchen to NGO |
-| **4. Reconcile** | Distribution/disposal logging and Ledger period filters | Export NAAC/CSR audit CSVs with SHA-256 checksums or share an opt-in partner seal (`/partner/:id`) |
+| `latest.json` | Windows x64 auto-update feed (SHA-256 verified) | [Download JSON](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/latest.json) |
+| `latest-android.json` | Android in-place auto-update feed (`version_code: 50600`) | [Download JSON](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/latest-android.json) |
+| `SHA256SUMS.txt` | Windows installer SHA-256 digest | [View File](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/SHA256SUMS.txt) |
+| `PlateLink-5.6.0-rc.1-android-SHA256SUMS.txt` | Android APK SHA-256 digest | [View File](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/PlateLink-5.6.0-rc.1-android-SHA256SUMS.txt) |
 
-## Verify Downloads (SHA-256)
+**Minimum requirements:** Windows 10/11 (64-bit x64) or Android 14+ (API 34+). Windows ARM64 and macOS builds are not included in `v5.6.0-rc.1`.
 
-| File | SHA-256 |
+---
+
+## Rescue Engines
+
+PlateLink ships **five purpose-built operational engines** engineered specifically for surplus food coordination across Indian cities:
+
+| Engine | What It Does | Output & Safeguards |
+| :--- | :--- | :--- |
+| **1. Tamper-Evident Custody Ledger** | Chains handoff records with **SHA-256 hash links** and **Ed25519 digital signatures** per event | Public `/verify/:hash` verification page flags `Cryptographically Verified` or `Tampering Detected` (`CHAIN BROKEN`) if any historical row is modified |
+| **2. Photo Integrity & Quality Guard** | Computes **64-bit perceptual `dHash`** fingerprints, luminance brightness, and Laplacian sharpness on pickup/inspection images | Flags duplicate/reused photos (`Hamming distance <= 5`), overly dark shots, and blurry images before acceptance |
+| **3. Thermal Safety Decay Model** | Models time-temperature exposure across the **5°C–60°C bacterial danger zone** using batch prep time and holding condition | Dynamic decision-support guidance only — never replaces physical visual, aroma, or FSSAI inspection |
+| **4. Bayesian NGO Reliability Scoring** | Tracks city-wide pickup completion using Beta-smoothed priors (`α₀ = 4, β₀ = 1`) derived from real `claim → sign` timestamps | Prevents new partners from being unfairly penalized while surfacing consistent turnaround performance |
+| **5. Surplus Waste Forecasting** | Groups closed batches by **dish × weekday × meal shift** (`>= 3` samples required) with leave-last-out z-score spike detection | Conservative trim-kg suggestions and private `₹/kg` monthly savings estimates for donor kitchens |
+
+---
+
+## What’s New in `v5.6.0-rc.1`
+
+- **Five Custom Rescue Engines:** End-to-end rollout of the `Ed25519` hash-chained custody ledger (`/verify/:hash`), `dHash` photo integrity & quality checks, 5°C–60°C thermal safety model, Bayesian NGO reliability scoring, and dish-level waste forecasting.
+- **Native Android Startup Intro:** Full-bleed warm off-white (`#FAF7F5`) and crimson (`#C62828`) 4-act native splash matching the web and Windows startup choreography without double-playing.
+- **Zero-Waste Partner Seal Fixes:** Synchronous clipboard copy fallback (reliable inside Electron and Android WebView), same-origin Electron clipboard permission allowlist, non-wrapping action buttons, and proper `Preview` info-window routing for `/partner/:id`.
+- **Google Maps Dialog Fix:** Scoped PlateLink modal and sticky `<header>` styles to `dialog.pl-dialog` so Google Maps’ native `Map Data` popup renders unclipped across desktop, Android, and web.
+- **Web Info-Window Routing (Windows):** Fixed footer and legal cross-links (`Privacy`, `Terms`, `Refunds`, `Contact`, `About`, `Disclaimer`, `Guides`, `Downloads`, `/verify/:hash`, `/partner/:id`) to open cleanly inside a sandboxed child window sharing parent session state.
+- **Browser Email Verification & Password Reset:** Public `/auth/verify-email` and `/auth/reset-password` flows remain reachable under read-only web mode while stripping URL tokens immediately via `history.replaceState`.
+- **Website Clarity & Compliance Upgrades:** Removed the redundant downloads banner from the homepage; added plain-HTML operational surplus guides (`/guides`), `/disclaimer`, `/robots.txt`, `/sitemap.xml`, and Google personalized-ad opt-out disclosures in the Privacy Policy. **Pricing remains web-only and hidden inside Windows and Android apps.**
+
+---
+
+## Architecture & Platform Boundaries
+
+| Surface | Role | Write Access & Isolation |
+| :--- | :--- | :--- |
+| **Windows Desktop App** | Full donor, NGO, and admin workspace | Isolated sandboxed renderer, session cookie flushing, native auto-updater via `latest.json` |
+| **Android 14+ App** | Full mobile donor, NGO, and admin workspace | Native WebView (`minSdk 34`, `targetSdk 36`), release-signed APK, camera/GPS prompts, in-place updater via `latest-android.json` |
+| **Public Web Portal (`phonkblaster.me`)** | NGO directory, `/downloads`, `/guides`, `/pricing`, `/partner/:id`, `/verify/:hash`, `/relay`, and legal pages | Read-only web directory by default; workspace writes require the desktop or Android app |
+
+### End-to-End Rescue Workflow
+
+| Stage | Action | Record Created |
+| :--- | :--- | :--- |
+| **1. List** | Donor posts surplus vegetarian batch with quantity, holding temperature, allergens, and use-by deadline | Atomic offer dispatch (or auto-split across 2–3 verified NGOs within 5 km) |
+| **2. Verify & Claim** | Admin-approved, same-city FSSAI-verified NGO claims the batch | Timestamped claim event chained into the custody ledger |
+| **3. Inspect & Handover** | Pickup inspection checklist, EXIF-stripped & `dHash`-checked evidence photo, optional expiring `/relay` volunteer link | Signed `Ed25519` handoff record verifiable at `/verify/:hash` |
+| **4. Reconcile & Report** | Distribution/disposal logging, period filtering, and private `₹/kg` cost tracking | Audit-ready NAAC/CSR CSV export with SHA-256 digest & opt-in `/partner/:id` Zero-Waste Seal |
+
+---
+
+## Verify Integrity (SHA-256 & Certificate)
+
+Always verify release hashes before installing binaries downloaded outside automatic in-app updates.
+
+| File | SHA-256 Digest |
 | :--- | :--- |
-| `PlateLink-5.5.0-Setup.exe` | `bab7295ac4786bd7df90cba11a261637e13fec5685a35e56983efefaf25a2b9a` |
-| `PlateLink-5.5.0.apk` | `0248dac850bfa3983da74c6dbc187664cbf03695b8ef0db03a718839a4f8eed8` |
+| `PlateLink-5.6.0-rc.1-Setup.exe` | `3cd1229c4b39cee0db7d6a357d954b8ec89398596564cd0cb51a3b0434a0c2ae` |
+| `PlateLink-5.6.0-rc.1.apk` | `48784ac1afa5fc295db0ecf8c6685c4d85ea12a8147b9e4db9a1377d8ef7d9ee` |
+| **Android Signing Certificate (APK v2/v3)** | `fa4eddee8f934c020aa47f4f56c246669863f769d0c77859bf32f09103ae66ac` |
 
 <details>
-<summary><strong>Verify checksums on Windows (PowerShell)</strong></summary>
+<summary><strong>Windows verification commands (PowerShell / cmd)</strong></summary>
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PlateLink-5.5.0-Setup.exe
-Get-FileHash -Algorithm SHA256 .\PlateLink-5.5.0.apk
+# PowerShell
+Get-FileHash -Algorithm SHA256 .\PlateLink-5.6.0-rc.1-Setup.exe
+Get-FileHash -Algorithm SHA256 .\PlateLink-5.6.0-rc.1.apk
 ```
 
-Compare against `SHA256SUMS.txt` and `PlateLink-5.5.0-android-SHA256SUMS.txt` attached to the release.
+```cmd
+:: Command Prompt
+certutil -hashfile PlateLink-5.6.0-rc.1-Setup.exe SHA256
+certutil -hashfile PlateLink-5.6.0-rc.1.apk SHA256
+```
 
 </details>
 
-## Updates
+<details>
+<summary><strong>Linux / macOS & Android APK signature verification</strong></summary>
 
-- **Android 14+:** Checks `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest-android.json` over HTTPS, verifies the APK SHA-256 digest, shows **What’s New**, and updates in place cleanly (signed with the same release certificate across upgrades).
-- **Windows x64:** Starting with `v5.5.0`, Windows checks `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest.json`, verifies the SHA-256 digest of `Setup.exe`, and installs updates automatically with **no `.zip` archives**. *(Existing `v5.0.2` installs only support `.zip` updates — run `PlateLink-5.5.0-Setup.exe` once manually to switch to `.exe` auto-updates.)*
+```bash
+sha256sum PlateLink-5.6.0-rc.1-Setup.exe PlateLink-5.6.0-rc.1.apk
+apksigner verify --print-certs PlateLink-5.6.0-rc.1.apk
+```
 
-## Security, Privacy & Notices
+Confirm `Signer #1 certificate SHA-256 digest` equals:
+`fa4eddee8f934c020aa47f4f56c246669863f769d0c77859bf32f09103ae66ac`
 
-- **Security:** Argon2id password hashing, strict nonce CSP, SSRF-protected outbound fetches, EXIF stripping on uploaded photos/certificates, persistent device sessions, and SHA-256 verified Android updates.
-- **Food-safety responsibility:** Donor kitchens and NGOs remain physically responsible for inspecting food quality, safe holding temperatures, allergen labeling, and complying with applicable FSSAI surplus-food regulations.
-- **Unsigned Windows installers:** Windows Defender SmartScreen may show an *Unknown publisher* prompt on first launch until code signing is configured.
-- **Policies:** [Privacy Policy](https://phonkblaster.me/privacy-policy) · [Terms of Service](https://phonkblaster.me/terms-of-service) · [Refund Policy](https://phonkblaster.me/refund-policy) · [Contact Us](https://phonkblaster.me/contact) · [About Us](https://phonkblaster.me/about). Signed-in users can delete their account and associated data directly inside **Settings → Delete My Account**.
+</details>
 
+---
+
+## Automatic Updates & Upgrading
+
+- **Windows x64:** Installed `v5.5.0+` builds poll `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest.json`, verify the SHA-256 digest of `Setup.exe`, and apply updates with **no `.zip` archives**. *(Legacy `v5.0.2` installs only support `.zip` updates — run `PlateLink-5.6.0-rc.1-Setup.exe` once manually to switch.)*
+- **Android 14+:** Installed APKs poll `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest-android.json`, verify the APK SHA-256 digest, and install in place using the same release signing certificate (`version_code: 50600 > 50500`).
+- **Troubleshooting stale Windows desktop icons:** Windows Explorer may cache an older shortcut thumbnail after upgrading. Run `ie4uinit.exe -show`, press `F5` on the desktop, or restart Windows Explorer to display the updated crimson/white icon.
+
+---
+
+## Security, Trust & Public Policies
+
+- **Application Security:** Argon2id password hashing, strict nonce Content Security Policy, SSRF-guarded outbound fetches, EXIF metadata stripping on uploads, persistent device sessions, fail-closed KYC/FSSAI NGO review, and SHA-256 verified updates.
+- **Unsigned Windows Installer Notice:** Windows Defender SmartScreen may display an *Unknown publisher* prompt on first install until EV/OV Authenticode signing is enabled. Always match SHA-256 checksums above.
+- **Operational & Food-Safety Disclaimer:** PlateLink is a software coordination and record-keeping tool — **not** a food-safety authority. Thermal decay alerts, meal/CO₂e estimates, and waste forecasts are decision-support estimates only. Donor kitchens and NGOs remain independently responsible for physical food inspection, holding temperatures, allergen disclosures, and compliance with applicable FSSAI surplus-food regulations.
+- **Privacy & Account Controls:** Users can withdraw optional consent or permanently remove their account inside **Settings → Delete My Account** (or via `/delete-account`).
+
+| Resource | Public URL |
+| :--- | :--- |
+| Operational Surplus Guides | [phonkblaster.me/guides](https://phonkblaster.me/guides) |
+| About Us | [phonkblaster.me/about](https://phonkblaster.me/about) |
+| Contact & Support | [phonkblaster.me/contact](https://phonkblaster.me/contact) |
+| Privacy Policy | [phonkblaster.me/privacy-policy](https://phonkblaster.me/privacy-policy) |
+| Terms of Service | [phonkblaster.me/terms-of-service](https://phonkblaster.me/terms-of-service) |
+| Refund & Cancellation Policy | [phonkblaster.me/refund-policy](https://phonkblaster.me/refund-policy) |
+| Disclaimer | [phonkblaster.me/disclaimer](https://phonkblaster.me/disclaimer) |
+| Delete Account | [phonkblaster.me/delete-account](https://phonkblaster.me/delete-account) |
+
+*Policy pages are operational drafts provided for transparency and are not legal advice.*
+
+---
 
 ## License & Proprietary Notice
 
-- **Not Open Source — All Rights Reserved.** PlateLink (application binaries, backend, UI, artwork, logo, and documentation) is strictly proprietary software.
-- **Strictly Prohibited:** Copying, redistributing, re-hosting, modifying, decompiling, reverse engineering, or publishing derivative works without explicit written authorization is prohibited.
-- This repository exists solely to distribute official compiled **PlateLink** releases, SHA-256 checksums, and Android update manifests to end users.
+- **Not Open Source — All Rights Reserved.** PlateLink (compiled binaries, backend services, UI, artwork, logo, copy, and release infrastructure) is strictly proprietary software.
+- **Strictly Prohibited:** Copying, redistributing, re-hosting, modifying, decompiling, reverse engineering, scraping, or publishing derivative works without explicit written permission from the owner is prohibited.
+- This repository exists exclusively to distribute official compiled **PlateLink** releases, SHA-256 checksums, and auto-update manifests.
 
 <div align="center">
-  <small>PlateLink &nbsp;·&nbsp; Compiled installers, signed APKs &amp; SHA-256 checksums only &nbsp;·&nbsp; <a href="https://github.com/Denvex-CV/PlateLink/releases">All Releases</a></small>
+  <small>PlateLink &nbsp;·&nbsp; Official Release Distribution Only &nbsp;·&nbsp; <a href="https://github.com/Denvex-CV/PlateLink/releases">All Releases</a> &nbsp;·&nbsp; <a href="https://phonkblaster.me">phonkblaster.me</a></small>
 </div>
