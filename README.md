@@ -37,7 +37,7 @@
 
 | Platform | File | Size | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **Windows Intel / AMD (x64)** | `PlateLink-5.5.0-Setup.exe` | 109.6 MB | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/download/v5.5.0/PlateLink-5.5.0-Setup.exe) |
+| **Windows Intel / AMD (x64)** | `PlateLink-5.5.0-Setup.exe` | 109.7 MB | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/download/v5.5.0/PlateLink-5.5.0-Setup.exe) |
 | **Android 14+ (API 34+)** | `PlateLink-5.5.0.apk` | 289 KB | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/download/v5.5.0/PlateLink-5.5.0.apk) |
 | **Web Directory** | Public lookup & downloads | Browser | [phonkblaster.me/downloads](https://phonkblaster.me/downloads) |
 
@@ -67,7 +67,7 @@
 
 | File | SHA-256 |
 | :--- | :--- |
-| `PlateLink-5.5.0-Setup.exe` | `99dbcfb3e66ba939524e73fc98ce4b34fe295d306306d091bb08fe3bb27bc4d3` |
+| `PlateLink-5.5.0-Setup.exe` | `bab7295ac4786bd7df90cba11a261637e13fec5685a35e56983efefaf25a2b9a` |
 | `PlateLink-5.5.0.apk` | `0248dac850bfa3983da74c6dbc187664cbf03695b8ef0db03a718839a4f8eed8` |
 
 <details>
@@ -85,7 +85,7 @@ Compare against `SHA256SUMS.txt` and `PlateLink-5.5.0-android-SHA256SUMS.txt` at
 ## Updates
 
 - **Android 14+:** Checks `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest-android.json` over HTTPS, verifies the APK SHA-256 digest, shows **What’s New**, and updates in place cleanly (signed with the same release certificate across upgrades).
-- **Windows x64:** Download and run `PlateLink-5.5.0-Setup.exe` directly from the latest release (`.zip` auto-update bundles are excluded starting with `v5.5.0`).
+- **Windows x64:** Starting with `v5.5.0`, Windows checks `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest.json`, verifies the SHA-256 digest of `Setup.exe`, and installs updates automatically with **no `.zip` archives**. *(Existing `v5.0.2` installs only support `.zip` updates — run `PlateLink-5.5.0-Setup.exe` once manually to switch to `.exe` auto-updates.)*
 
 ## Security, Privacy & Notices
 
