@@ -11,8 +11,8 @@
 **Production-grade surplus vegetarian food rescue for India — verified NGO matching, tamper-evident custody chains, thermal safety guidance, and audit-ready impact reporting.**
 
 <p>
-  <a href="https://github.com/Denvex-CV/PlateLink/releases/tag/v5.6.0-rc.1">
-    <img src="https://img.shields.io/badge/release-v5.6.0--rc.1%20(Latest)-C62828?style=for-the-badge&labelColor=141111" alt="PlateLink v5.6.0-rc.1" />
+  <a href="https://github.com/Denvex-CV/PlateLink/releases/tag/v5.6.0-rc.2">
+    <img src="https://img.shields.io/badge/release-v5.6.0--rc.2%20(Latest)-C62828?style=for-the-badge&labelColor=141111" alt="PlateLink v5.6.0-rc.2" />
   </a>
   <img src="https://img.shields.io/badge/Windows-x64-1F1E1D?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Android-14%2B%20(API%2034%2B)-1F1E1D?style=for-the-badge&logo=android&logoColor=white" alt="Android 14+" />
@@ -35,24 +35,24 @@
 
 ---
 
-## Downloads (`v5.6.0-rc.1`)
+## Downloads (`v5.6.0-rc.2`)
 
-> **Channel notice:** `v5.6.0-rc.1` is named as a pre-release while published as GitHub **`Latest`** so existing Windows and Android installations can update automatically. No `.zip` archives are shipped — direct installers and signed APKs only.
+> **Channel notice:** `v5.6.0-rc.2` is named as a pre-release while published as GitHub **`Latest`** so existing Windows and Android installations can update automatically. No `.zip` archives are shipped — direct installers and signed APKs only.
 
 | Platform | Artifact | Size | Version / Code | Direct Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows Intel / AMD (x64)** | `PlateLink-5.6.0-rc.1-Setup.exe` | 109.6 MB (`114,893,315 B`) | `5.6.0-rc.1` | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/PlateLink-5.6.0-rc.1-Setup.exe) |
-| **Android 14+ (API 34+)** | `PlateLink-5.6.0-rc.1.apk` | 294 KB (`300,926 B`) | `5.6.0-rc.1` (`50600`) | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/PlateLink-5.6.0-rc.1.apk) |
+| **Windows Intel / AMD (x64)** | `PlateLink-5.6.0-rc.2-Setup.exe` | 109.6 MB (`114,886,293 B`) | `5.6.0-rc.2` | [Download Installer](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.2/PlateLink-5.6.0-rc.2-Setup.exe) |
+| **Android 14+ (API 34+)** | `PlateLink-5.6.0-rc.2.apk` | 293 KB (`300,214 B`) | `5.6.0-rc.2` (`50601`) | [Download APK](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.2/PlateLink-5.6.0-rc.2.apk) |
 | **Web Directory & Guides** | Public read-only portal | Browser | Live | [phonkblaster.me/downloads](https://phonkblaster.me/downloads) |
 
 | Release Metadata | Purpose | Link |
 | :--- | :--- | :--- |
-| `latest.json` | Windows x64 auto-update feed (SHA-256 verified) | [Download JSON](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/latest.json) |
-| `latest-android.json` | Android in-place auto-update feed (`version_code: 50600`) | [Download JSON](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/latest-android.json) |
-| `SHA256SUMS.txt` | Windows installer SHA-256 digest | [View File](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/SHA256SUMS.txt) |
-| `PlateLink-5.6.0-rc.1-android-SHA256SUMS.txt` | Android APK SHA-256 digest | [View File](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.1/PlateLink-5.6.0-rc.1-android-SHA256SUMS.txt) |
+| `latest.json` | Windows x64 auto-update feed (SHA-256 verified) | [Download JSON](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.2/latest.json) |
+| `latest-android.json` | Android in-place auto-update feed (`version_code: 50601`) | [Download JSON](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.2/latest-android.json) |
+| `SHA256SUMS.txt` | Windows installer SHA-256 digest | [View File](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.2/SHA256SUMS.txt) |
+| `PlateLink-5.6.0-rc.2-android-SHA256SUMS.txt` | Android APK SHA-256 digest | [View File](https://github.com/Denvex-CV/PlateLink/releases/download/v5.6.0-rc.2/PlateLink-5.6.0-rc.2-android-SHA256SUMS.txt) |
 
-**Minimum requirements:** Windows 10/11 (64-bit x64) or Android 14+ (API 34+). Windows ARM64 and macOS builds are not included in `v5.6.0-rc.1`.
+**Minimum requirements:** Windows 10/11 (64-bit x64) or Android 14+ (API 34+). Windows ARM64 and macOS builds are not included in `v5.6.0-rc.2`.
 
 ---
 
@@ -70,7 +70,11 @@ PlateLink ships **five purpose-built operational engines** engineered specifical
 
 ---
 
-## What’s New in `v5.6.0-rc.1`
+## What’s New in `v5.6.0-rc.2`
+
+- **Startup Animations Fixed (PC, Android & Web):** Desktop, Android, and Web intros now follow PlateLink’s own **Reduce motion** setting instead of freezing when Windows visual-effects flags (`Adjust for best performance`) or Android `Animator duration scale = 0` are active.
+- **Working Global `Reduce motion` Setting:** Turning on **Settings → Reduce motion** now disables the startup intro (shortening desktop launch wait to ~450 ms), CSS transitions, skeleton shimmers, map loaders, and ambient particles across the entire app, persisted to Electron and Android preferences.
+- **Seamless Windows Title Bar Backdrop:** Modal backdrops now start cleanly below the 34px caption strip so the white `— □ ×` controls blend seamlessly with zero harsh cutout.
 
 - **Five Custom Rescue Engines:** End-to-end rollout of the `Ed25519` hash-chained custody ledger (`/verify/:hash`), `dHash` photo integrity & quality checks, 5°C–60°C thermal safety model, Bayesian NGO reliability scoring, and dish-level waste forecasting.
 - **Native Android Startup Intro:** Full-bleed warm off-white (`#FAF7F5`) and crimson (`#C62828`) 4-act native splash matching the web and Windows startup choreography without double-playing.
@@ -107,8 +111,8 @@ Always verify release hashes before installing binaries downloaded outside autom
 
 | File | SHA-256 Digest |
 | :--- | :--- |
-| `PlateLink-5.6.0-rc.1-Setup.exe` | `3cd1229c4b39cee0db7d6a357d954b8ec89398596564cd0cb51a3b0434a0c2ae` |
-| `PlateLink-5.6.0-rc.1.apk` | `48784ac1afa5fc295db0ecf8c6685c4d85ea12a8147b9e4db9a1377d8ef7d9ee` |
+| `PlateLink-5.6.0-rc.2-Setup.exe` | `9ab18f1371ed7adc134f7d9d04500e006242a010cf548d304083f95cad953af0` |
+| `PlateLink-5.6.0-rc.2.apk` | `f952e0d442e9220743fa06354c3db9a751d1e16b2c239638ffa9f7518c39af6b` |
 | **Android Signing Certificate (APK v2/v3)** | `fa4eddee8f934c020aa47f4f56c246669863f769d0c77859bf32f09103ae66ac` |
 
 <details>
@@ -116,14 +120,14 @@ Always verify release hashes before installing binaries downloaded outside autom
 
 ```powershell
 # PowerShell
-Get-FileHash -Algorithm SHA256 .\PlateLink-5.6.0-rc.1-Setup.exe
-Get-FileHash -Algorithm SHA256 .\PlateLink-5.6.0-rc.1.apk
+Get-FileHash -Algorithm SHA256 .\PlateLink-5.6.0-rc.2-Setup.exe
+Get-FileHash -Algorithm SHA256 .\PlateLink-5.6.0-rc.2.apk
 ```
 
 ```cmd
 :: Command Prompt
-certutil -hashfile PlateLink-5.6.0-rc.1-Setup.exe SHA256
-certutil -hashfile PlateLink-5.6.0-rc.1.apk SHA256
+certutil -hashfile PlateLink-5.6.0-rc.2-Setup.exe SHA256
+certutil -hashfile PlateLink-5.6.0-rc.2.apk SHA256
 ```
 
 </details>
@@ -132,8 +136,8 @@ certutil -hashfile PlateLink-5.6.0-rc.1.apk SHA256
 <summary><strong>Linux / macOS & Android APK signature verification</strong></summary>
 
 ```bash
-sha256sum PlateLink-5.6.0-rc.1-Setup.exe PlateLink-5.6.0-rc.1.apk
-apksigner verify --print-certs PlateLink-5.6.0-rc.1.apk
+sha256sum PlateLink-5.6.0-rc.2-Setup.exe PlateLink-5.6.0-rc.2.apk
+apksigner verify --print-certs PlateLink-5.6.0-rc.2.apk
 ```
 
 Confirm `Signer #1 certificate SHA-256 digest` equals:
@@ -145,8 +149,8 @@ Confirm `Signer #1 certificate SHA-256 digest` equals:
 
 ## Automatic Updates & Upgrading
 
-- **Windows x64:** Installed `v5.5.0+` builds poll `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest.json`, verify the SHA-256 digest of `Setup.exe`, and apply updates with **no `.zip` archives**. *(Legacy `v5.0.2` installs only support `.zip` updates — run `PlateLink-5.6.0-rc.1-Setup.exe` once manually to switch.)*
-- **Android 14+:** Installed APKs poll `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest-android.json`, verify the APK SHA-256 digest, and install in place using the same release signing certificate (`version_code: 50600 > 50500`).
+- **Windows x64:** Installed `v5.5.0+` builds poll `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest.json`, verify the SHA-256 digest of `Setup.exe`, and apply updates with **no `.zip` archives**. *(Legacy `v5.0.2` installs only support `.zip` updates — run ``PlateLink-5.6.0-rc.2-Setup.exe` once manually to switch.)*
+- **Android 14+:** Installed APKs poll `https://github.com/Denvex-CV/PlateLink/releases/latest/download/latest-android.json`, verify the APK SHA-256 digest, and install in place using the same release signing certificate (`version_code: 50601 > 50600 > 50500`).
 - **Troubleshooting stale Windows desktop icons:** Windows Explorer may cache an older shortcut thumbnail after upgrading. Run `ie4uinit.exe -show`, press `F5` on the desktop, or restart Windows Explorer to display the updated crimson/white icon.
 
 ---
